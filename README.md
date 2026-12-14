@@ -11,8 +11,3 @@
 **Lead Software Engineer & AI Specialist** · Melbourne, Australia
 
 Building intelligent systems across **Generative AI** (LLM-powered platforms), **financial crime detection** (real-time risk screening), **particle physics tooling** (LHC/CERN), and **cloud-scale systems** (event-streaming microservices, zero-downtime deployments).
-
-**Languages:** Java · TypeScript · Python · C# · Rust  
-**Cloud/Data:** AWS · Azure · GCP · Kafka · Graph DBs  
-**AI/ML:** Generative AI · LLMs · Model Evaluation · OCR  
-**DevOps:** Terraform · Docker · CI/CD  
